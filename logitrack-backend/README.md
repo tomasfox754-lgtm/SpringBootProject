@@ -1,7 +1,7 @@
 # LogiTrack — Backend
 
 Proyecto Spring Boot 3.5.7, Java 17+, Maven, MySQL, JWT y auditoría automática.
-Incluye código fuente, pruebas, scripts SQL y Swagger. No incluye frontend.
+Incluye código fuente, pruebas, scripts SQL y Swagger. 
 
 ## Abrir en IntelliJ
 
@@ -27,8 +27,6 @@ JWT_SECRET=tu-clave-aleatoria-de-al-menos-32-bytes
 ADMIN_USERNAME=admin
 ADMIN_PASSWORD=tu-clave-de-8-a-60-caracteres
 ```
-
-No actives demo al utilizar MySQL. `schema.sql` y `data.sql` se ejecutan automáticamente; el administrador se crea si no existe.
 
 ## Terminal
 

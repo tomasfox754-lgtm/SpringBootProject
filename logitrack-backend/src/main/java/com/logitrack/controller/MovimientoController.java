@@ -62,5 +62,12 @@ public class MovimientoController {
     @GetMapping("/{id}")
     public ResponseEntity<MovimientoDtoResponse> buscar(@PathVariable @Positive Long id) {
         return ResponseEntity.ok(movimientoService.buscarId(id));
+
     }
-}
+        @GetMapping("/recientes")
+                public List<MovimientoDtoResponse> recientes() {
+            return movimientoService.listar(null, null)
+                    .stream().limit(10).toList();
+        }
+    }
+
