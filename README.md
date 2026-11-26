@@ -7,6 +7,10 @@ Incluye código fuente, pruebas, scripts SQL y Swagger. No incluye frontend.
 
 <img width="1537" height="1710" alt="image" src="https://github.com/user-attachments/assets/a1f32c75-61f7-4500-a6a0-4e54a1113ef5" />
 
+#EXAMEN SPRINGBOOT
+<img width="3072" height="1729" alt="image" src="https://github.com/user-attachments/assets/a03fa510-af05-4f6f-ad20-3a4aeb8c634c" />
+<img width="3072" height="1729" alt="image" src="https://github.com/user-attachments/assets/a629bf39-bed0-4801-9b37-3499ee393e4a" />
+
 
 ## Abrir en IntelliJ
 
